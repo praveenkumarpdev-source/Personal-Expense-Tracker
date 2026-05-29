@@ -1,0 +1,37 @@
+[
+  {
+    "category": "briyani",
+    "description": "dinner",
+    "amount": 87.99
+  },
+  {
+    "category": "food ",
+    "description": "lunch",
+    "amount": 255.98
+  },
+  {
+    "category": "food",
+    "description": "breakfast",
+    "amount": 67.9
+  },
+  {
+    "category": "food",
+    "description": "lunch",
+    "amount": 78.09
+  },
+  {
+    "category": "Food",
+    "description": "Lunch",
+    "amount": 36.56
+  },
+  {
+    "category": "food",
+    "description": "briyani",
+    "amount": 100.0
+  },
+  {
+    "category": "Food ",
+    "description": "dosa",
+    "amount": 30.0
+  }
+]
