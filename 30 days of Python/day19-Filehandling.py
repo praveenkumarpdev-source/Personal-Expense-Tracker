@@ -70,3 +70,26 @@ person = {
 }
 with open(r'D:/files/json_example', 'w', encoding='utf-8') as f:
     json.dump(person, f, ensure_ascii=False, indent=4)
+
+#File with CSV Extension
+import csv
+with open(r'D:/files/csv_example') as f:
+    csv_reader = csv.reader(f,delimiter=',')
+    line_count = 0
+    for row in csv_reader:
+        if line_count == 0:
+            print(f'Coloumn names are :{", ".join(row)}')
+            line_count +=1
+        else:
+            print(
+                f'\t{row[0]} is a teacher. He live is{row[1], {row[2]}}')
+    print(f'Number of line: {line_count}')
+
+#file with xlsx extension
+import xlrd
+excel = xlrd.open_workbook('sample.xls')
+print(excel.nsheets)
+print(excel.sheet_names)
+
+#File with XML Extension
+
